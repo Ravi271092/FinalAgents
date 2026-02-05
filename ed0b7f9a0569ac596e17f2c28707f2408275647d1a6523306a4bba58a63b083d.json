@@ -1,0 +1,146 @@
+{
+  "test_cases": [
+    {
+      "TestCaseID": "TC-001",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter a valid username (e.g., \"john.doe\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display a success message or redirect to the dashboard",
+      "Type": "Positive"
+    },
+    {
+      "TestCaseID": "TC-002",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter an invalid username (e.g., \"@#\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the username is invalid",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-003",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Leave the username field blank\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the username cannot be empty",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-004",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter a very long username (e.g., \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the username is too long",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-005",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter a valid password (e.g., \"password123\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display a success message or redirect to the dashboard",
+      "Type": "Positive"
+    },
+    {
+      "TestCaseID": "TC-006",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter an invalid password (e.g., \"password\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the password is invalid",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-007",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Leave the password field blank\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the password cannot be empty",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-008",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter a very long password (e.g., \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the password is too long",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-009",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Leave both the username and password fields blank\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that both the username and password cannot be empty",
+      "Type": "Negative"
+    },
+    {
+      "TestCaseID": "TC-010",
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "Title": "",
+      "Preconditions": "",
+      "Steps": "Enter a very long username (e.g., \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\")\nEnter a valid password (e.g., \"password123\")\nClick the \"Sign in\" button",
+      "ExpectedResult": "The application should display an error message indicating that the username is too long",
+      "Type": "Negative"
+    }
+  ],
+  "rtm": [
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-001",
+      "CoverageType": "Full"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-002",
+      "CoverageType": "Partial"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-003",
+      "CoverageType": "Full"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-004",
+      "CoverageType": "Partial"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-005",
+      "CoverageType": "Full"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-006",
+      "CoverageType": "Partial"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-007",
+      "CoverageType": "Full"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-008",
+      "CoverageType": "Partial"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-009",
+      "CoverageType": "Full"
+    },
+    {
+      "RequirementID": "REQ-SCREENSHOT 2026-01-21 175702",
+      "TestCaseID": "TC-010",
+      "CoverageType": "Partial"
+    }
+  ]
+}

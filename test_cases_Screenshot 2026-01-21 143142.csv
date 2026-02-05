@@ -1,0 +1,19 @@
+TestCaseID,RequirementID,Title,Preconditions,Steps,ExpectedResult,Type
+TC-001,REQ-SCREENSHOT 2026-01-21 143142,Test Username Field with Valid Input,,"1. Enter a valid username in the username field.
+2. Click on the '+' button.
+3. Verify that the search results page is displayed correctly.",The search results page should be displayed with the searched keyword.,Positive
+TC-002,REQ-SCREENSHOT 2026-01-21 143142,Test Username Field with Invalid Input,,"1. Enter an invalid username in the username field.
+2. Click on the '+' button.
+3. Verify that an error message is displayed.",An error message should be displayed indicating that the username is invalid.,Negative
+TC-003,REQ-SCREENSHOT 2026-01-21 143142,Test Username Field with Empty Input,,"1. Leave the username field empty.
+2. Click on the '+' button.
+3. Verify that an error message is displayed.",An error message should be displayed indicating that the username cannot be empty.,Negative
+TC-004,REQ-SCREENSHOT 2026-01-21 143142,Test Password Field with Valid Input,,"1. Enter a valid password in the password field.
+2. Click on the '+' button.
+3. Verify that the search results page is displayed correctly.",The search results page should be displayed with the searched keyword.,Positive
+TC-005,REQ-SCREENSHOT 2026-01-21 143142,Test Password Field with Invalid Input,,"1. Enter an invalid password in the password field.
+2. Click on the '+' button.
+3. Verify that an error message is displayed.",An error message should be displayed indicating that the password is invalid.,Negative
+TC-006,REQ-SCREENSHOT 2026-01-21 143142,Test Password Field with Empty Input,,"1. Leave the password field empty.
+2. Click on the '+' button.
+3. Verify that an error message is displayed.",An error message should be displayed indicating that the password cannot be empty.,Negative

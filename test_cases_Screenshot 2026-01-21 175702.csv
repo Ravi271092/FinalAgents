@@ -1,0 +1,22 @@
+TestCaseID,RequirementID,Title,Preconditions,Steps,ExpectedResult,Type
+TC-001,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter a valid username (e.g., ""john.doe"")
+Click the ""Sign in"" button",The application should display a success message or redirect to the dashboard,Positive
+TC-002,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter an invalid username (e.g., ""@#"")
+Click the ""Sign in"" button",The application should display an error message indicating that the username is invalid,Negative
+TC-003,REQ-SCREENSHOT 2026-01-21 175702,,,"Leave the username field blank
+Click the ""Sign in"" button",The application should display an error message indicating that the username cannot be empty,Negative
+TC-004,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter a very long username (e.g., ""abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"")
+Click the ""Sign in"" button",The application should display an error message indicating that the username is too long,Negative
+TC-005,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter a valid password (e.g., ""password123"")
+Click the ""Sign in"" button",The application should display a success message or redirect to the dashboard,Positive
+TC-006,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter an invalid password (e.g., ""password"")
+Click the ""Sign in"" button",The application should display an error message indicating that the password is invalid,Negative
+TC-007,REQ-SCREENSHOT 2026-01-21 175702,,,"Leave the password field blank
+Click the ""Sign in"" button",The application should display an error message indicating that the password cannot be empty,Negative
+TC-008,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter a very long password (e.g., ""abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"")
+Click the ""Sign in"" button",The application should display an error message indicating that the password is too long,Negative
+TC-009,REQ-SCREENSHOT 2026-01-21 175702,,,"Leave both the username and password fields blank
+Click the ""Sign in"" button",The application should display an error message indicating that both the username and password cannot be empty,Negative
+TC-010,REQ-SCREENSHOT 2026-01-21 175702,,,"Enter a very long username (e.g., ""abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"")
+Enter a valid password (e.g., ""password123"")
+Click the ""Sign in"" button",The application should display an error message indicating that the username is too long,Negative
